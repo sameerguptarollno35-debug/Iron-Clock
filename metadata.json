@@ -1,0 +1,6 @@
+{
+  "name": "IronClock: Hands-Free Timer",
+  "description": "A completely hands-free voice controlled timer and stopwatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
